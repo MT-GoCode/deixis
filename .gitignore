@@ -1,0 +1,12 @@
+.DS_Store
+/Sessions/
+Voice/.env
+Voice/.venv/
+__pycache__/
+*.pyc
+build/
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+.swiftpm/
